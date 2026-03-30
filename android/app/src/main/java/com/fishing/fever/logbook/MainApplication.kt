@@ -1,4 +1,4 @@
-package com.fishingfeverlogbook
+package com.fishing.fever.logbook
 
 import android.app.Application
 import com.facebook.react.PackageList

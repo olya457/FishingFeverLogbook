@@ -1,4 +1,4 @@
-package com.fishingfeverlogbook
+package com.fishing.fever.logbook
 
 import com.facebook.react.ReactActivity
 import com.facebook.react.ReactActivityDelegate
